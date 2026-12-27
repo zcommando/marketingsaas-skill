@@ -1,0 +1,12 @@
+{
+  "name": "marketingsaas-plays",
+  "owner": { "name": "MarketingSaaS.com" },
+  "description": "Marketing plays for software with few users, from MarketingSaaS.com.",
+  "plugins": [
+    {
+      "name": "marketingsaas",
+      "source": "./",
+      "description": "Picks marketing plays that fit your product, with reported results and sources."
+    }
+  ]
+}

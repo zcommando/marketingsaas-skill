@@ -1,0 +1,38 @@
+# Every Monday, and whenever you run it by hand, copies the current plays from
+# MarketingSaaS.com. If anything changed, commits a new version. Then makes a
+# release with the zip that people upload to claude.ai.
+name: Update and release
+on:
+  schedule:
+    - cron: '0 15 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 24, package-manager-cache: false }
+      - name: Copy the current plays
+        if: github.event_name != 'push'
+        run: |
+          node scripts/update.mjs
+          if ! git diff --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -am 'Update the plays'
+            git push
+          fi
+      - name: Release this version, once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=v$(node -p "require('./.claude-plugin/plugin.json').version")
+          if gh release view "$V" >/dev/null 2>&1; then echo "$V is already released."; exit 0; fi
+          (cd skills && zip -qr ../marketingsaas.zip marketingsaas)
+          gh release create "$V" marketingsaas.zip --target "$(git rev-parse HEAD)" --title "$V" --notes "Upload marketingsaas.zip to Claude, or update the plugin in Claude Code."

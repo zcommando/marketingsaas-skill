@@ -1,0 +1,13 @@
+{
+  "name": "marketingsaas",
+  "displayName": "MarketingSaaS",
+  "version": "1.0.0",
+  "description": "Picks marketing plays for a finished product that has few users, from a small library of what real software did and the results it reported.",
+  "author": {
+    "name": "MarketingSaaS.com",
+    "url": "https://www.marketingsaas.com"
+  },
+  "homepage": "https://www.marketingsaas.com/skill",
+  "license": "MIT",
+  "repository": "https://github.com/zcommando/marketingsaas-skill"
+}
