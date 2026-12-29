@@ -23,7 +23,7 @@ const rules = await read('skill.md');
 // Stop rather than publish a broken or half-empty library.
 if (!Array.isArray(plays) || plays.length < 10) throw new Error('Too few plays. Nothing was changed.');
 for (const p of plays) {
-  for (const k of ['title', 'product', 'who', 'problemLabel', 'reported', 'result', 'leavesOut', 'wontWork', 'url', 'source']) {
+  for (const k of ['title', 'product', 'who', 'problemLabel', 'reported', 'result', 'wontWork', 'url', 'source']) {
     if (typeof p[k] !== 'string' || !p[k]) throw new Error(`${p.id}: ${k} is missing. Nothing was changed.`);
   }
   if (!p.steps?.length) throw new Error(`${p.id}: steps are missing. Nothing was changed.`);
@@ -36,7 +36,7 @@ if (!rules.startsWith('---\nname: marketingsaas\n') || !rules.includes('\n## Rul
 const out = [
   '# The plays',
   '',
-  'Each one is an account from 2025 or later. Results are as each founder reported them. Nobody has audited them.',
+  'Each one is an account from 2025 or later. Results are as each founder reported them.',
   '',
   '## Contents',
   '',
@@ -48,7 +48,6 @@ const out = [
     `- Problem: ${p.problemLabel}`,
     `- Who did it: ${p.product}, ${p.who}`,
     `- What they reported (${p.reported}): ${p.result}`,
-    `- What the story leaves out: ${p.leavesOut}`,
     `- Won't work when: ${p.wontWork}`,
     '- Steps:',
     ...p.steps.map((s, i) => `  ${i + 1}. ${s}`),
