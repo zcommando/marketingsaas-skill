@@ -1,6 +1,6 @@
 # The plays
 
-Each one is an account from 2025 or later. Results are as each founder reported them. Nobody has audited them.
+Each one is an account from 2025 or later. Results are as each founder reported them.
 
 ## Contents
 
@@ -30,7 +30,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: Nobody is signing up
 - Who did it: TaskerArmy, a Shopify app from agency owner Samuel Noriega
 - What they reported (2026-12-23): 32 installs and 4 paying shops in its first month on the Shopify App Store, with no ads.
-- What the story leaves out: Its first users were the founder's own agency clients. The $5,000 to $10,000 a month mentioned in the story includes agency work.
 - Won't work when: Your customers don't use a platform with an app store, or yours would sit beside dozens of apps like it. About 80% of apps launched on Shopify in 2026 have no reviews.
 - Steps:
   1. Search the store for your job. If the top apps have bad recent reviews, that's your opening.
@@ -45,7 +44,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: Nobody is signing up
 - Who did it: ReelDrop, an Instagram reply tool built by Piyush Sachdeva alongside a full-time job
 - What they reported (2026-12-21): 40 of its 94 paying customers came from search engines. Posting every day on X, Reddit and LinkedIn brought 5.
-- What the story leaves out: The numbers come from a Reddit post by the founder, with no payment record shown. We don't know which pages brought the 40 customers. Another 43 came directly or by word of mouth, which is hard to copy.
 - Won't work when: Nobody searches for what you do yet, or you need a customer this month. Search takes months to build up.
 - Steps:
   1. List ten things a customer would type when they are ready to buy: a rival's name plus “alternative”, or the job plus their trade.
@@ -60,7 +58,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: Nobody is signing up
 - Who did it: Tally, a form builder with 7 full-time staff and no investors
 - What they reported (2026-12-01): In one week in November 2026, 46% of new users said they found Tally through AI, mostly ChatGPT and Claude.
-- What the story leaves out: Tally had been talking in public for five years. ReelDrop, a much newer product, got 187 signups from ChatGPT and only 3 of them paid.
 - Won't work when: You launched last month and nobody has written about you. AI tools repeat what other pages say, so there has to be something to repeat.
 - Steps:
   1. Ask ChatGPT and Claude the question your customer would ask. Write down the products and pages they name.
@@ -75,7 +72,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: Nobody is signing up
 - Who did it: Four SaaS launches, four unnamed products that launched on Product Hunt in May 2026
 - What they reported (2026-06-03): All four finished near the top. They got between 71 and 450 signups in a week. The highest-ranked one had no paying customers from it yet.
-- What the story leaves out: It's a questionnaire with four full answers and no product names. The founders reported their own numbers in the weeks after launch, so later sales are missing.
 - Won't work when: This is advice to wait. If you already have a mailing list or followers who like your app, a launch can still be worth it.
 - Steps:
   1. Put 40 hours beside the alternatives. It's enough time to write to 200 people one at a time.
@@ -90,7 +86,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: Nobody is signing up
 - Who did it: Pep AI, a health tracking phone app by Cedric Roberge, a solo founder and student
 - What they reported (2026-05-24): A post in a few niche subreddits built a waiting list and brought 100 downloads on launch day.
-- What the story leaves out: This is a phone app, not a SaaS sold to businesses. Its later growth came from $30,000 spent on influencers in a month, so the Reddit post explains the start and nothing more.
 - Won't work when: Nobody in the group is using a homemade fix. If they put up with the problem quietly, they may not care enough to switch.
 - Steps:
   1. Look for posts that share a template, a spreadsheet or a long manual routine for your problem.
@@ -105,7 +100,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: Nobody is signing up
 - Who did it: SuperX, a tool for growing on X, by solo founder Rob Hallam
 - What they reported (2025-12-29): The normal launch post got 32,000 views and 26 signups. A selfie with the story behind it got 46,000 views and added $1,000 in monthly revenue in a day.
-- What the story leaves out: The founder has more than 34,000 followers, and the product is for people on X. Asked how many customers cancel, the founder said “close to about 30”, without saying more.
 - Won't work when: Nobody follows you yet. Then almost nobody sees either post, so start with direct messages.
 - Steps:
   1. Write the honest version: who you are, what you tried before, why you made this and who it's for.
@@ -120,7 +114,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: Nobody is signing up
 - Who did it: Foldwrap, a Figma-to-HTML5 banner tool built by Alex, a solo founder
 - What they reported (2025-06-14): Its first real users came from helpful Reddit replies. It had 6 paying users after about a year of full-time work.
-- What the story leaves out: The founder doesn't say how many replies it took or how many people signed up. Six customers in a year is slow, and it was full-time work.
 - Won't work when: The communities your customers use ban links or delete posts from new accounts. Read the rules first.
 - Steps:
   1. Set F5Bot alerts for two rivals and for the words people use when the problem annoys them.
@@ -135,7 +128,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: I don’t know who to contact
 - Who did it: TaskerArmy, a Shopify app from agency owner Samuel Noriega
 - What they reported (2026-12-23): Three of the agency's own clients used it before it was public. It had 4 paying shops a month after launch.
-- What the story leaves out: The founder already had an agency with the right clients. The story doesn't say if those three pay for the app separately.
 - Won't work when: You've never worked with this kind of customer. Then do one job for one of them by hand, for a fee, and learn what they need.
 - Steps:
   1. List past clients, old employers and colleagues who have this problem.
@@ -150,7 +142,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: I don’t know who to contact
 - Who did it: An unnamed founder, who sells an email template tool to small agencies
 - What they reported (2026-07-06): 5 messages, 3 replies, 2 people tried it, and 1 paid $49 a month within four days.
-- What the story leaves out: The founder isn't named, and the site telling the story sells a course. Five messages is a tiny sample, and all five were already in the founder's LinkedIn network.
 - Won't work when: You send the same text to five hundred people. This worked because each person had just described the problem.
 - Steps:
   1. Search LinkedIn, Reddit or X for the problem in your customer's own words. Sort by newest.
@@ -166,12 +157,11 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: I don’t know who to contact
 - Who did it: ChatSEO, an SEO tool with three founders
 - What they reported (2026-05-21): 10% to 25% of people replied to messages that included a check of their own site.
-- What the story leaves out: They sent about 50 messages a day from a list collected by software, which can break LinkedIn's rules. Do yours by hand. The story also gives two different time spans for the growth.
 - Won't work when: Your app needs private data before it can show anything. Then offer a sample report made from public data.
 - Steps:
   1. Decide what your app can tell a stranger using only what's public.
   2. Do it for ten people who fit your customer description.
-  3. Send the finding first, in plain words. Mention the app in the last line.
+  3. Send it by hand, because automated messages can break LinkedIn's rules. Put the finding first, in plain words. Mention the app in the last line.
   4. Keep a list of who replied and what you found for them. Send more of that kind.
 - Play: https://www.marketingsaas.com/plays/send-a-finding
 - Original account: https://www.mrrstory.com/stories/how-chatseo-grew-to-14k-mrr-using-only-organic-traffic
@@ -181,7 +171,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: I don’t know who to contact
 - Who did it: PostPlanify, a social media planner by solo founder Hasan Cagli
 - What they reported (2026-05-13): Its first paying users came from personal demos for people who had complained about the problem on X and Reddit.
-- What the story leaves out: The story doesn't say how many people were contacted or how many said yes. The product was making about $1,600 a month when it was published.
 - Won't work when: Your price is a few dollars and you can't give anyone 15 minutes. Even then, do it for the first ten.
 - Steps:
   1. Write to people who complained in the last few weeks. Offer to show them, on a call, how you'd do their exact task.
@@ -196,7 +185,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: I don’t know who to contact
 - Who did it: Loomaru, a SaaS for online stores by founder Vadim Sharapov
 - What they reported (2026-05-01): About 80 clever emails a week booked no calls. Shorter, plainer ones started booking calls in the second week.
-- What the story leaves out: There's no number of calls. By the founder's own estimate it takes about 500 emails to get one or two paid trials, and Loomaru is still looking for a product people want.
 - Won't work when: You can't say something specific about each person. Without that, a short email is just short spam.
 - Steps:
   1. Choose 20 companies you can look at properly. Open each site and find one real thing your app would fix.
@@ -211,7 +199,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: I look like every other app
 - Who did it: Tiiny Host, a file and website host
 - What they reported (2026-09-21): About $400,000 a year from people who aren't developers, doing a job that developers use Netlify for.
-- What the story leaves out: The figure was given on a podcast and repeated in this article. The product took years to get here, and the article doesn't say how customers found it.
 - Won't work when: The new group doesn't have the problem often enough to pay for it, or the big tool already has a good page for them.
 - Steps:
   1. Write down every kind of person who has signed up so far, even the odd ones.
@@ -227,7 +214,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: I look like every other app
 - Who did it: PostPlanify, a social media planner by solo founder Hasan Cagli
 - What they reported (2026-05-13): One flat price with unlimited users, while rivals add $10 to $50 for each person. About $1,600 in monthly revenue.
-- What the story leaves out: The founder doesn't say how many customers chose it because of the price. It also changed its customer and features around the same time.
 - Won't work when: Each extra user really does cost you money, for example in AI fees. Work that out before you promise unlimited anything.
 - Steps:
   1. For each rival, work out the bill for a customer who's grown to ten people.
@@ -242,7 +228,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: I look like every other app
 - Who did it: Parseur, a tool that pulls data out of documents, run by a team of six
 - What they reported (2026-04-02): It removed almost every setup step once AI could do them. The founder reports 60% growth year over year.
-- What the story leaves out: Parseur is about ten years old, and about 95% of customers find it through search it built up over years. The setup change didn't do this alone. The founder also says AI answers in Google have cut the site's traffic, though not its signups.
 - Won't work when: The setup is where people learn to trust you, as with payroll or health records. Shorten it there, but don't hide it.
 - Steps:
   1. Watch one person sign up. Say nothing, and count the steps before they get something useful.
@@ -257,7 +242,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: People say they’ll build it themselves
 - Who did it: Plastic Bank, where a small web team tested what to build and what to buy
 - What they reported (2026-01-14): It had a copy about 90% done in five hours, then paid $23 a month for the real product that same afternoon.
-- What the story leaves out: One team, one author, and the estimates are theirs. The same team built its own landing pages in about nine hours and dropped a $250 a month tool.
 - Won't work when: The sum goes the other way. If your app is expensive, simple and rarely breaks, some buyers should build it.
 - Steps:
   1. Put your price and their hours into the build or buy calculator.
@@ -272,7 +256,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: People try it but don’t pay
 - Who did it: ChatSEO, an SEO tool with three founders
 - What they reported (2026-05-21): 100 people got it free, on condition that they joined a feedback call. Beta users became the first paying customers.
-- What the story leaves out: The story doesn't say how many of the 100 paid, or what was asked on the calls.
 - Won't work when: You're looking for compliments. If you explain and defend the app during the call, you'll learn nothing.
 - Steps:
   1. Offer free access to people who fit your customer description, in exchange for one 20-minute call.
@@ -287,7 +270,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: People try it but don’t pay
 - Who did it: PostPlanify, a social media planner by solo founder Hasan Cagli
 - What they reported (2026-05-13): Hobby users kept cancelling. After moving to marketing agencies, the founder says cancellations “dropped drastically.”
-- What the story leaves out: There's no figure for cancellations before or after. The founder also raised prices and pushed yearly plans, which changes the count.
 - Won't work when: You have no contact with the business customers you want. Get two of them on a call before you change the product.
 - Steps:
   1. Look at who's still active after a month. Write down their jobs.
@@ -302,7 +284,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: People try it but don’t pay
 - Who did it: Foldwrap, a Figma-to-HTML5 banner tool built by Alex, a solo founder
 - What they reported (2025-06-14): Everyone was on the free plan. A limit on saving longer animations brought the first payment the next day.
-- What the story leaves out: The story doesn't say how many free users there were. One payment the next day may be partly luck, and it had 6 paying users when it was written.
 - Won't work when: People haven't reached a useful result yet. Then a limit only makes them leave sooner.
 - Steps:
   1. Write down the exact moment someone gets the thing they came for: the export, the report, the sent invoice.
@@ -317,7 +298,6 @@ Each one is an account from 2025 or later. Results are as each founder reported 
 - Problem: People try it but don’t pay
 - Who did it: Changelogfy, a product updates tool by Paulo Castellano
 - What they reported (2025-06-06): It dropped its free plan and asked for a card first. Signups fell, and the founder says monthly revenue grew 50%.
-- What the story leaves out: There's no starting figure and no time span, so 50% could be a small amount of money. The founder calls it a gradual change.
 - Won't work when: You have few signups or nobody has paid yet. A card form will hide what's really wrong. Let people in and talk to them.
 - Steps:
   1. Count your free users and how many of them have ever paid.

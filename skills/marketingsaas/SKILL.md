@@ -31,6 +31,4 @@ If people can't try the app, or its page doesn't say what it does, say that firs
 4. **What to change on your page.** Quote the current headline. Write a new headline and the line under it. Then list up to two more changes. Mark any claim that needs proof.
 5. **A first message to send.** Under 70 words, to one real kind of person, about their problem. Put a [blank] where a true detail about that person goes. End with one easy question. It has to sound like a person wrote it.
 
-Then finish with **What to do this week:** one or two plays from `plays.md`. Read `plays.md` first. For each one, say which founder did it, what they reported and when, why it fits here, what the story leaves out, and the link. Skip a play if its "Won't work when" line describes this app. If none fits, say so.
-
-End with one line: this is one AI's opinion, and five talks with real customers beat it.
+Then finish with **What to do this week:** one or two plays from `plays.md`. Read `plays.md` first. For each one, say which founder did it, what they reported and when, why it fits here, and the link. Skip a play if its "Won't work when" line describes this app. If none fits, say so. Stop there, with no disclaimer or closing note.
