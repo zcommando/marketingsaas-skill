@@ -9,7 +9,7 @@ Help someone who has built something get people to use it. Recommend up to three
 
 ## 1. Learn what they built
 
-If there is a project here, read what tells you who it is for and what it does: the README, the landing page copy, the pricing, the sign-up steps. Read only that. Do not open secrets, customer data or analytics exports.
+If there is a project here, read what tells you who it is for and what it does: the README, the landing page copy, the pricing, the sign-up steps. Read only that. Do not open secrets, customer data or analytics exports. Do not change any files.
 
 Say back in one or two sentences what it is and who it is for, so they can correct you.
 

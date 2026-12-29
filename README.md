@@ -16,9 +16,17 @@ It reads your project, asks up to three questions and picks up to three marketin
 
 Then ask: *I built this. How do I get people to use it?*
 
+**Any other coding agent, or nothing to install.** Paste this into it:
+
+```
+Help me find my first users by following the instructions at https://www.marketingsaas.com/prompt.md
+```
+
+It has the same rules and plays. We have tested it with Claude only so far.
+
 ## What it reads and sends
 
-It reads your README, page copy, pricing and sign-up steps, inside your own Claude session. It sends nothing to us. The plays are a text file in the skill, so it makes no network requests. There are no ads, no paid placements and no tracking.
+It reads your README, page copy, pricing and sign-up steps, inside your own Claude session. It sends nothing to us. The plays are a text file in the skill, so the installed skill makes no network requests. There are no ads, no paid placements and no tracking.
 
 ## The plays
 
@@ -30,6 +38,6 @@ To get new plays, run `claude plugin update marketingsaas@marketingsaas-plays`, 
 
 ## For the maintainer
 
-`scripts/update.mjs` copies the plays from the site. The "Update and release" action runs it every Monday, raises the version if anything changed, and makes the zip. GitHub pauses scheduled actions after 60 quiet days, so run it by hand after adding a play.
+`scripts/update.mjs` copies the rules (`SKILL.md`) and the plays from the site, so change them there. Edits made here are overwritten. The "Update and release" action runs it every Monday, raises the version if anything changed, and makes the zip. GitHub pauses scheduled actions after 60 quiet days, so run it by hand after adding a play.
 
 MIT license. Works with Claude. Not made or endorsed by Anthropic.

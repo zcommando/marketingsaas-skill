@@ -1,7 +1,7 @@
 {
   "name": "marketingsaas",
   "displayName": "MarketingSaaS",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Picks marketing plays for a finished product that has few users, from a small library of what real software did and the results it reported.",
   "author": {
     "name": "MarketingSaaS.com",
