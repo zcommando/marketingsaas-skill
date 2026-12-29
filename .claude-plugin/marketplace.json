@@ -1,12 +1,12 @@
 {
   "name": "marketingsaas-plays",
   "owner": { "name": "MarketingSaaS.com" },
-  "description": "Marketing plays for software with few users, from MarketingSaaS.com.",
+  "description": "Helps SaaS founders get customers, from MarketingSaaS.com.",
   "plugins": [
     {
       "name": "marketingsaas",
       "source": "./",
-      "description": "Picks marketing plays that fit your product, with reported results and sources."
+      "description": "Who your customer is, where to find them, what to change on your page and a first message to send."
     }
   ]
 }

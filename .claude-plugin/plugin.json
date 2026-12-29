@@ -1,8 +1,8 @@
 {
   "name": "marketingsaas",
   "displayName": "MarketingSaaS",
-  "version": "1.0.1",
-  "description": "Picks marketing plays for a finished product that has few users, from a small library of what real software did and the results it reported.",
+  "version": "1.0.2",
+  "description": "Tells a SaaS founder who their customer is, where to find them and what to change on their page, then writes a first message to send.",
   "author": {
     "name": "MarketingSaaS.com",
     "url": "https://www.marketingsaas.com"
