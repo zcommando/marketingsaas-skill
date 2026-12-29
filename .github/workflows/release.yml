@@ -1,6 +1,8 @@
 # Every Monday, and whenever you run it by hand, copies the current rules and plays from
 # MarketingSaaS.com. If anything changed, commits a new version. Then makes a
 # release with the zip that people upload to claude.ai.
+# If it can't, it opens one issue (one email) and closes it once a run works again,
+# so a problem never sends the same failure email over and over.
 name: Update and release
 on:
   schedule:
@@ -8,8 +10,10 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
+    paths: ['.claude-plugin/plugin.json']
 permissions:
   contents: write
+  issues: write
 concurrency: release
 jobs:
   release:
@@ -19,9 +23,12 @@ jobs:
       - uses: actions/setup-node@v5
         with: { node-version: 24, package-manager-cache: false }
       - name: Copy the current rules and plays
+        id: copy
+        continue-on-error: true
         if: github.event_name != 'push'
         run: |
-          node scripts/update.mjs
+          # The site may be halfway through an update, so give it ten minutes.
+          node scripts/update.mjs || { sleep 300; node scripts/update.mjs; } || { sleep 300; node scripts/update.mjs; }
           if ! git diff --quiet; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
@@ -29,6 +36,9 @@ jobs:
             git push
           fi
       - name: Release this version, once
+        id: release
+        if: steps.copy.outcome != 'failure'
+        continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -36,3 +46,17 @@ jobs:
           if gh release view "$V" >/dev/null 2>&1; then echo "$V is already released."; exit 0; fi
           (cd skills && zip -qr ../marketingsaas.zip marketingsaas)
           gh release create "$V" marketingsaas.zip --target "$(git rev-parse HEAD)" --title "$V" --notes "Upload marketingsaas.zip to Claude, or update the plugin in Claude Code."
+      - name: Open one issue if something failed, close it if all is well
+        env:
+          GH_TOKEN: ${{ github.token }}
+          FAILED: ${{ steps.copy.outcome == 'failure' || steps.release.outcome == 'failure' }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          TITLE='The skill could not be updated'
+          OPEN=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --json number,title --jq ".[] | select(.title == \"$TITLE\") | .number" | head -1)
+          if [ "$FAILED" = true ]; then
+            echo "::warning::The update or the release failed. Read the steps above."
+            [ -n "$OPEN" ] || gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body "People still get the last good version. Read what went wrong: $RUN"
+          elif [ -n "$OPEN" ]; then
+            gh issue close "$OPEN" --repo "$GITHUB_REPOSITORY" --comment "Fixed: $RUN"
+          fi
