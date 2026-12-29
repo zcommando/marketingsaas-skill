@@ -10,7 +10,6 @@ const from = process.argv[2] || 'https://www.marketingsaas.com';
 const RULES = 'skills/marketingsaas/SKILL.md';
 const FILE = 'skills/marketingsaas/plays.md';
 const MANIFEST = '.claude-plugin/plugin.json';
-const STAGES = { 'first-10': 'First 10 users', 'first-100': 'First 100 users', growth: 'Ready to grow' };
 
 const read = async (name) => {
   if (!from.startsWith('https://')) return readFileSync(`${from}/${name}`, 'utf8');
@@ -24,10 +23,10 @@ const rules = await read('skill.md');
 // Stop rather than publish a broken or half-empty library.
 if (!Array.isArray(plays) || plays.length < 10) throw new Error('Too few plays. Nothing was changed.');
 for (const p of plays) {
-  for (const k of ['title', 'product', 'channel', 'result', 'leavesOut', 'wontWork', 'url', 'source']) {
+  for (const k of ['title', 'product', 'who', 'problemLabel', 'reported', 'result', 'leavesOut', 'wontWork', 'url', 'source']) {
     if (typeof p[k] !== 'string' || !p[k]) throw new Error(`${p.id}: ${k} is missing. Nothing was changed.`);
   }
-  if (!STAGES[p.stage] || !p.steps?.length) throw new Error(`${p.id}: stage or steps are missing. Nothing was changed.`);
+  if (!p.steps?.length) throw new Error(`${p.id}: steps are missing. Nothing was changed.`);
 }
 
 if (!rules.startsWith('---\nname: marketingsaas\n') || !rules.includes('\n## Rules\n') || rules.includes('{{')) {
@@ -37,19 +36,20 @@ if (!rules.startsWith('---\nname: marketingsaas\n') || !rules.includes('\n## Rul
 const out = [
   '# The plays',
   '',
-  'Results are as each founder or company reported them. Nobody has audited them.',
+  'Each one is an account from 2025 or later. Results are as each founder reported them. Nobody has audited them.',
   '',
   '## Contents',
   '',
-  ...Object.entries(STAGES).flatMap(([id, label]) => plays.filter((p) => p.stage === id).map((p) => `- ${label}, ${p.channel}: ${p.title} (${p.product})`)),
+  ...plays.map((p) => `- ${p.problemLabel}: ${p.title} (${p.product})`),
   ...plays.flatMap((p) => [
     '',
     `## ${p.title} (${p.product})`,
     '',
-    `- Stage: ${STAGES[p.stage]}. Channel: ${p.channel}.`,
-    `- Reported result: ${p.result}`,
-    `- The account leaves out: ${p.leavesOut}`,
-    `- Will not work when: ${p.wontWork}`,
+    `- Problem: ${p.problemLabel}`,
+    `- Who did it: ${p.product}, ${p.who}`,
+    `- What they reported (${p.reported}): ${p.result}`,
+    `- What the story leaves out: ${p.leavesOut}`,
+    `- Won't work when: ${p.wontWork}`,
     '- Steps:',
     ...p.steps.map((s, i) => `  ${i + 1}. ${s}`),
     `- Play: ${p.url}`,
